@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+server.out.log
+server.err.log
+reports/
+data/

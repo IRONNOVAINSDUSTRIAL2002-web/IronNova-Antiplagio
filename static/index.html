@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IronNova Integrity</title>
+  <link rel="icon" href="/static/ironnova-antiplagio.png" type="image/png">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="workspace">
+      <header class="topbar">
+        <div class="brand">
+          <img src="/static/ironnova-antiplagio.png" alt="Logo IronNova Antiplagio">
+          <div>
+            <span class="eyebrow">IronNova Industrial</span>
+            <h1>IronNova Antiplagio</h1>
+            <p>Antiplagio privado para revisar el documento completo contra fuentes propias, web publica y senales de IA.</p>
+          </div>
+        </div>
+        <div class="top-actions">
+          <span class="private-badge">Solo local: 127.0.0.1</span>
+          <button id="sampleBtn" class="ghost" type="button">Probar ejemplo</button>
+        </div>
+      </header>
+
+      <form id="reviewForm" class="grid">
+        <section class="panel editor">
+          <div class="panel-head">
+            <h2>Documento a revisar</h2>
+            <span id="wordBadge">0 palabras</span>
+          </div>
+          <textarea id="text" name="text" placeholder="Pega texto aqui si lo deseas, o sube un PDF, DOCX, TXT, MD o RTF para revisar el documento completo."></textarea>
+          <label class="file">
+            <input id="target" name="target" type="file" accept=".txt,.md,.rtf,.pdf,.docx">
+            <span>Subir documento principal hasta 250 MB</span>
+          </label>
+        </section>
+
+        <aside class="panel controls">
+          <div class="panel-head">
+            <h2>Fuentes de comparacion</h2>
+          </div>
+          <label class="file tall">
+            <input id="corpus" name="corpus" type="file" accept=".txt,.md,.rtf,.pdf,.docx" multiple>
+            <span>Subir documentos propios</span>
+          </label>
+          <div id="corpusList" class="file-list">Sin documentos fuente.</div>
+
+          <label class="switch">
+            <input id="web" name="web" type="checkbox">
+            <span>Comparar tambien contra internet</span>
+          </label>
+
+          <label class="range">
+            <span>Frases web a consultar</span>
+            <input id="webLimit" name="webLimit" type="range" min="3" max="30" value="12">
+            <b id="webLimitText">12</b>
+          </label>
+
+          <button class="primary" type="submit">Analizar ahora</button>
+          <p class="fine">Tus archivos se procesan en esta computadora. La revision web usa resultados publicos y puede depender de tu conexion.</p>
+        </aside>
+      </form>
+    </section>
+
+    <section id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Analizando similitud, estructura y fuentes...</p>
+    </section>
+
+    <section id="results" class="results hidden">
+      <div class="metrics">
+        <article>
+          <span>Riesgo general</span>
+          <strong id="riskScore">0%</strong>
+        </article>
+        <article>
+          <span>Similitud local</span>
+          <strong id="localScore">0%</strong>
+        </article>
+        <article>
+          <span>Coincidencia web</span>
+          <strong id="webScore">0%</strong>
+        </article>
+        <article>
+          <span>Senales IA</span>
+          <strong id="aiScore">0%</strong>
+        </article>
+        <article>
+          <span>Bloques revisados</span>
+          <strong id="blockCount">0</strong>
+        </article>
+      </div>
+
+      <div class="result-grid">
+        <section class="panel">
+          <h2>Resumen ejecutivo</h2>
+          <ul id="recommendations" class="clean-list"></ul>
+          <div id="downloads" class="downloads"></div>
+        </section>
+        <section class="panel">
+          <h2>Diagnostico IA</h2>
+          <div id="aiSignals" class="signals"></div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <h2>Coincidencias en documentos propios</h2>
+        <div id="sourceTable" class="table"></div>
+        <h3>Revision completa del documento</h3>
+        <div id="blockMatches" class="matches"></div>
+        <h3>Coincidencias destacadas</h3>
+        <div id="matches" class="matches"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Revision web publica</h2>
+        <div id="webResults" class="web-results"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

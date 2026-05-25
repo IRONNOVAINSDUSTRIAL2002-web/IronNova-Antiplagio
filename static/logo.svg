@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+  <title id="title">IronNova Integrity</title>
+  <desc id="desc">Logo academico industrial con birrete, libro, engrane y texto Innova</desc>
+  <rect width="640" height="520" fill="#ffffff"/>
+  <g transform="translate(112 28)">
+    <path d="M208 42 28 124l180 80 180-80-180-82Z" fill="#061a2f"/>
+    <path d="M82 154v72c0 28 56 56 126 56s126-28 126-56v-72l-126 56L82 154Z" fill="#071d34"/>
+    <path d="M84 226c72 26 156 26 248 0" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+    <path d="M44 138v98" stroke="#061a2f" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="44" cy="250" r="13" fill="#061a2f"/>
+    <path d="M44 263 24 326h40L44 263Z" fill="#061a2f"/>
+  </g>
+  <g transform="translate(174 174)">
+    <path d="M30 0c58 10 98 32 120 66v176C120 207 80 186 30 180V0Z" fill="#061a2f"/>
+    <path d="M306 0c-58 10-98 32-120 66v176c30-35 70-56 120-62V0Z" fill="#0f62b6"/>
+    <path d="M150 66c10-18 26-34 48-48v224c-18 10-34 22-48 38V66Z" fill="#ffffff"/>
+    <path d="M62 98c26 6 48 16 66 30M62 132c26 6 48 16 66 30M62 166c26 6 48 16 66 30" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(328 75)">
+    <path d="M92 0h42l9 38 32 14 32-22 30 30-22 32 14 33 39 8v42l-39 9-14 32 22 32-30 30-32-22-32 14-9 38H92l-8-38-33-14-32 22-30-30 22-32-14-32-38-9v-42l38-8 14-33-22-32 30-30 32 22 33-14L92 0Z" fill="#1168bd"/>
+    <circle cx="113" cy="154" r="70" fill="#ffffff"/>
+    <path d="M113 92 170 125v65l-57 33-57-33v-65l57-33Z" fill="none" stroke="#1168bd" stroke-width="10" stroke-linejoin="round"/>
+    <path d="m56 125 57 34 57-34M113 159v64" fill="none" stroke="#1168bd" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(70 414)">
+    <path d="M0 0h45v72H0V0Zm67 0h44l60 72h-48L88 30v42H67V0Zm127 0h44l60 72h-48l-35-42v42h-21V0Zm145 0h79c25 0 43 15 43 36s-18 36-43 36h-79c-25 0-43-15-43-36s18-36 43-36Zm7 22c-13 0-21 5-21 14s8 14 21 14h65c13 0 21-5 21-14s-8-14-21-14h-65Z" fill="#061a2f"/>
+    <path d="M472 0h48l34 48 34-48h47l-57 72h-48L472 0Z" fill="#1168bd"/>
+  </g>
+</svg>
